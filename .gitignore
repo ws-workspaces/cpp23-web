@@ -1,0 +1,6 @@
+# Ephemeral / editor files
+*.log
+*.swp
+*~
+.DS_Store
+tmp/
